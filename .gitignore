@@ -1,0 +1,24 @@
+venv
+json_data.json
+.idea
+/.json_data-*.tmp
+
+# Local runtime/configuration and verification artifacts are not publication inputs.
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.sample
+.checks/
+*.log
+*.key
+*.pem
+*.csr
+/Games/
+/Pictures/
+/Videos/
+/Shaders/
+/kms-glsl/
+/dosbox-staging/
