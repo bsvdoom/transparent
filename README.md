@@ -113,7 +113,8 @@ minden projektkódot ő írt, átvett projektkód nincs. A saját MIT csak a jog
 licencelhető projektkódra vonatkozhat; külső binárisokra, DOSBox/GLSL-kódra, játékokra
 és médiára nem ad terjesztési engedélyt. Meglévő harmadik fél értesítései megőrzendők.
 
-A történet nélküli publikálást a tulajdonos külön intézi; a jelenlegi Git-előzmény
-nem lett megtisztítva. Venv, éles .env, állapot, helyi riport és engedély nélküli
-média/bináris ne kerüljön a publikálási tartalomba. A működési személyes útvonalakat
-és a publikálandó fájlokat külön ellenőrizni kell.
+Ez a publikus tár új, egyetlen init commitot tartalmaz; a korábbi Git-előzmény nincs benne.
+Korábban klónozott példányok és cache-ek ettől nem törlődnek. Ha a korábbi történetben
+lévő adat még érzékeny vagy használatban van, intézd a visszavonását/cseréjét. Venv,
+éles `.env`, futásállapot, helyi riport, valamint engedély nélküli média/bináris nem része
+a tárnak. A telepítési útvonalak és a tényleges Pi-konfiguráció továbbra kézi illesztést igényelnek.
